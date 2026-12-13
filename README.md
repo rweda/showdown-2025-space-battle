@@ -20,8 +20,8 @@ Congratulations to the winners:
 Watch the [full event recording](https://youtu.be/tqKqlIbU4Uo).
 
 Replay the contest in Makerchip:
-- [Full Showdown, all battles at once](https://makerchip.com/sandbox?code_url=https%3A%2F%2Fraw.githubusercontent.com%2Frweda%2Fshowdown-2025-space-battle%2F64b01360e1e75e9aa79041610d314ceb508fee3e%2Fshowdown_results.tlv#)
-- [Individual battles](https://makerchip.com/sandbox?code_url=https%3A%2F%2Fraw.githubusercontent.com%2Frweda%2Fshowdown-2025-space-battle%2F64b01360e1e75e9aa79041610d314ceb508fee3e%2Fshowdown_event.tlv#)
+- [Full Showdown, all battles at once](https://makerchip.com/sandbox?code_url=https%3A%2F%2Fraw.githubusercontent.com%2Frweda%2Fshowdown-2025-space-battle%2F99b9726eb1adf5621d725a5d9502cf0ccad24a8f%2Fshowdown_results.tlv#)
+- [Individual battles](https://makerchip.com/sandbox?code_url=https%3A%2F%2Fraw.githubusercontent.com%2Frweda%2Fshowdown-2025-space-battle%2F99b9726eb1adf5621d725a5d9502cf0ccad24a8f%2Fshowdown_event.tlv#)
 
 ## Rules of Combat
 
