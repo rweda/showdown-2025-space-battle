@@ -56,7 +56,7 @@
 
 \SV
    // Include the showdown framework.
-   m4_include_lib(https://raw.githubusercontent.com/rweda/showdown-2025-space-battle/a211a27da91c5dda590feac280f067096c96e721/showdown_lib.tlv)
+   m4_include_lib(https://raw.githubusercontent.com/rweda/showdown-2025-space-battle/5a70708f3fba2d9b3abcaee9e64e36255e2752db/showdown_lib.tlv)
 
 
 // [Optional]

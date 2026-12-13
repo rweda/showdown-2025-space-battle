@@ -28,7 +28,7 @@
    
 
    // Include the Showdown framework.
-   m4_include_lib(https://raw.githubusercontent.com/rweda/showdown-2025-space-battle/2eb3c397252e0ce371180e4c8c225cddca6dff86/showdown_lib.tlv)
+   m4_include_lib(https://raw.githubusercontent.com/rweda/showdown-2025-space-battle/5a70708f3fba2d9b3abcaee9e64e36255e2752db/showdown_lib.tlv)
    
    m5_makerchip_module
 \TLV match(_team1_num, _team2_num)
