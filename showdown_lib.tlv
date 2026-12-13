@@ -146,7 +146,7 @@
 \TLV verilog_wrapper(/_top, _github_id)
    \SV_plus
       m5_increment(Uniquifier, 1)
-      logic signed [7:0] id['']m5_Uniquifier['']energy [m5_SHIP_RANGE];
+      logic [7:0] id['']m5_Uniquifier['']energy [m5_SHIP_RANGE];
       logic signed [7:0] id['']m5_Uniquifier['']x [m5_SHIP_RANGE];
       logic signed [7:0] id['']m5_Uniquifier['']y [m5_SHIP_RANGE];
       logic signed [7:0] id['']m5_Uniquifier['']enemy_x_p [m5_SHIP_RANGE];
